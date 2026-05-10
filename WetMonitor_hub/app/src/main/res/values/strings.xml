@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">WetHub</string>
+    <string name="title_activity_peripheral">Settings</string>
+    <string name="dialog_title_setListItemName">請輸入要修改的名字</string>
+    <string name="dialog_Button_OK">OK</string>
+    <string name="dialog_Message_NoEnter">無輸入則還原名字</string>
+    <string name="ble_not_supported">這台手機不支援低功耗藍芽技術</string>
+    <string name="title_activity_start_app">StartAPP</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="title_activity_fake_service">FakeService</string>
+    <string name="title_activity_back_ground_service">BackGroundService</string>
+    <string name="title_activity_login_dialog">Login_dialog</string>
+    <string name="title_activity_start">StartActivity</string>
+    <string name="input_ip">請輸入IP</string>
+    <string name="ok">確定</string>
+
+</resources>
